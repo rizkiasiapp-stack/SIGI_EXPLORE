@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Peta interaktif destinasi wisata Kabupaten Sigi, Sulawesi Tengah.">
+<title>SIGI EXPLORE — Jelajahi Kabupaten Sigi</title>
+<link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="style.css">
+<script src="vendor/leaflet/leaflet.js" defer></script>
+<script src="foto/foto-lokal.js" defer></script>
+<script src="script.js" defer></script>
+</head>
+<body>
+<header>
+  <a class="brand" href="#jelajah" aria-label="SIGI EXPLORE, jelajah">
+    <span class="brand-icon" aria-hidden="true">✦</span><span><strong>SIGI<span>EXPLORE</span></strong><small>PARIWISATA KABUPATEN SIGI</small></span>
+  </a>
+  <nav aria-label="Navigasi utama"><a href="#jelajah">Jelajah</a><button type="button" id="dashboardButton">Statistik</button><button type="button" id="aboutButton">Tentang proyek</button></nav>
+  <span class="region">Sulawesi Tengah, Indonesia</span>
+</header>
+<main id="jelajah">
+  <aside class="sidebar" aria-label="Pencarian destinasi">
+    <div class="intro"><p class="eyebrow">PETA WISATA INTERAKTIF</p><h1>Jelajahi pesona Sigi.</h1><p>Temukan wisata alam dan desa wisata di Kabupaten Sigi.</p></div>
+    <form id="searchForm" role="search">
+      <label class="sr-only" for="searchInput">Cari destinasi</label>
+      <div class="search"><input id="searchInput" type="search" placeholder="Cari destinasi atau kecamatan…" autocomplete="off"><button type="submit" aria-label="Cari destinasi">Cari</button></div>
+      <label class="sr-only" for="category">Kategori wisata</label>
+      <select id="category"><option value="">Semua kategori wisata</option></select>
+      <label class="sr-only" for="district">Kecamatan</label><select id="district" class="district-select"><option value="">Semua kecamatan</option></select>
+      <div class="sort-row"><label for="sortBy">Urutkan</label><select id="sortBy"><option value="default">Urutan awal</option><option value="name">Nama A–Z</option><option value="nearest" disabled>Jarak terdekat (aktifkan GPS)</option></select></div>
+    </form>
+    <div class="result-heading"><h2>Destinasi wisata</h2><span id="count" aria-live="polite">Memuat…</span></div>
+    <div id="list" class="list" aria-busy="true"></div>
+    <p class="source-note">Data bersumber dari publikasi wisata dan geografis. Cek akses serta kondisi lokasi sebelum berkunjung.</p>
+  </aside>
+  <section class="map-section" aria-label="Peta wisata Kabupaten Sigi">
+    <div class="map-toolbar"><div><strong>Peta Kabupaten Sigi</strong><small id="status" role="status">Memuat data geografis…</small></div><div class="map-actions"><button id="locate" type="button">◎ Lokasi saya</button><button id="resetMap" type="button">↺ Reset peta</button></div></div>
+    <div id="map" tabindex="0" aria-label="Peta interaktif"></div>
+    <div class="map-bottom"><details class="legend"><summary>Legenda wisata</summary><div id="legend"></div></details><button type="button" id="layerButton">☷ Layer peta</button></div>
+    <div id="layerPanel" class="layer-panel" hidden><div class="panel-title"><strong>Layer peta</strong><button id="closeLayers" type="button" aria-label="Tutup layer">×</button></div><label for="basemap">Peta dasar</label><select id="basemap"><option value="osm">OpenStreetMap</option><option value="satellite">Satelit Esri</option></select><div id="layerOptions"></div></div>
+  </section>
+</main>
+<footer><span>SIGI EXPLORE · Kelompok 4 · STMIK Adhi Guna</span><span>Sumber: data QGIS, OpenStreetMap, geoBoundaries, Batas Administrasi Indonesia dan sumber wisata per destinasi.</span></footer>
+<dialog id="detailDialog" aria-labelledby="detailTitle"><div class="dialog-head"><h2 id="detailTitle">Detail destinasi</h2><button class="close" id="closeDetail" type="button" aria-label="Tutup detail">×</button></div><div id="detailBody"></div></dialog>
+<dialog id="aboutDialog" class="about-dialog" aria-labelledby="aboutTitle"><div class="dialog-head"><h2 id="aboutTitle">Tentang SIGI EXPLORE</h2><button class="close" id="closeAbout" type="button" aria-label="Tutup informasi">×</button></div><div class="dialog-body"><section class="academic-hero" aria-label="Identitas perguruan tinggi">
+  <div class="campus-logo"><img src="assets/logo-stmik-adhi-guna.webp" alt="Logo STMIK Adhi Guna" width="84" height="84"></div>
+  <div class="academic-hero-text"><p class="academic-kicker">STMIK ADHI GUNA</p><h3>SIGI EXPLORE</h3><p>WebGIS Pariwisata Kabupaten Sigi</p></div>
+</section>
+<section class="academic-section" aria-labelledby="academicTitle">
+  <h3 id="academicTitle">Informasi akademik</h3>
+  <dl class="academic-info">
+    <div><dt>Mata kuliah</dt><dd>Sistem Informasi Geografis</dd></div>
+    <div><dt>Dosen pengampu</dt><dd>Hasri Alvionita Hasan, S.Kom., M.Sc</dd></div>
+  </dl>
+</section>
+<section class="academic-section" aria-labelledby="teamTitle">
+  <h3 id="teamTitle">Tim pengembang · Kelompok 4</h3>
+  <ul class="team-grid">
+    <li><span class="member-initial" aria-hidden="true">R</span><div><strong>RIZKI</strong><span>NIM 5520124041</span></div></li>
+    <li><span class="member-initial" aria-hidden="true">MT</span><div><strong>MICHAEL TABOLU</strong><span>NIM 5520124030</span></div></li>
+    <li><span class="member-initial" aria-hidden="true">DF</span><div><strong>DHEA FITRIANI AISYAH</strong><span>NIM 5520124014</span></div></li>
+    <li><span class="member-initial" aria-hidden="true">C</span><div><strong>CALAUDIA</strong><span>NIM 5520124013</span></div></li>
+  </ul>
+</section>
+<h3>Tujuan proyek</h3><p>Mempermudah pengunjung menemukan wisata alam dan desa wisata Kabupaten Sigi melalui peta digital, pencarian, penyaringan kategori, informasi lokasi, dan tautan petunjuk arah.</p>
+<h3>Metodologi</h3><ol class="method"><li>Inventarisasi destinasi dan sumber publikasi wisata.</li><li>Pengolahan data spasial dan atribut menggunakan QGIS.</li><li>Ekspor data GeoJSON dalam WGS 84 (EPSG:4326).</li><li>Visualisasi menggunakan Leaflet, HTML, CSS, dan JavaScript.</li></ol><p>Data merupakan inventaris awal, bukan survei lapangan. Kondisi jalan, jam buka, tiket, dan akses perlu dikonfirmasi. Titik perairan atau kawasan luas bukan pintu masuk kendaraan.</p><p>Lokasi GPS hanya digunakan di perangkat ini untuk menampilkan posisi dan menghitung jarak garis lurus. Petunjuk arah membuka Google Maps.</p><h3>Data pendukung</h3><ul id="dataHealth"></ul><p>Foto berasal dari Commons dan halaman publikasi destinasi. Kredit dan status lisensi ditampilkan pada detail. Citra satelit dibedakan dari foto darat; foto eksternal yang gagal dimuat memiliki fallback citra satelit. Periksa izin penggunaan ulang sebelum publikasi.</p></div></dialog>
+<dialog id="dashboardDialog" class="dashboard-dialog" aria-labelledby="dashboardTitle">
+<div class="dialog-head"><h2 id="dashboardTitle">Statistik destinasi wisata</h2><button class="close" id="closeDashboard" type="button" aria-label="Tutup statistik">×</button></div>
+<div class="dialog-body"><p class="dashboard-note" id="dashboardNote">Memuat data…</p>
+<div id="statsSummary" class="stats-summary"></div>
+<div class="stats-columns"><section><h3>Destinasi menurut kategori</h3><div id="statsCategories"></div></section><section><h3>Destinasi menurut kecamatan</h3><div id="statsDistricts"></div></section></div>
+<p class="dashboard-note">Jumlah dihitung dari seluruh titik wisata yang dimuat, bukan jumlah semua objek wisata atau jumlah kunjungan di Kabupaten Sigi.</p>
+<div class="detail-actions"><button class="primary" id="downloadData" type="button" disabled>Unduh data GeoJSON</button></div></div>
+</dialog>
+<noscript>Aktifkan JavaScript untuk melihat peta wisata.</noscript>
+</body>
+</html>

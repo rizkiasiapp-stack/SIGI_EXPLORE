@@ -1,0 +1,324 @@
+{
+  "type": "FeatureCollection",
+  "name": "wisata_sigi",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "SGI-W001",
+      "properties": {
+        "id": "SGI-W001",
+        "nama": "Pemandian Air Panas Bora",
+        "name": "Pemandian Air Panas Bora",
+        "kategori": "Pemandian air panas",
+        "desa": "Bora",
+        "kecamatan": "Sigi Kota",
+        "kabupaten": "Sigi",
+        "provinsi": "Sulawesi Tengah",
+        "alamat": "Desa Bora, Kecamatan Sigi Kota, Kabupaten Sigi, Sulawesi Tengah, Indonesia",
+        "deskripsi": "Kompleks pemandian sumber air panas alami dengan latar perbukitan.",
+        "latitude": -1.054525,
+        "longitude": 119.938899,
+        "sumber_koordinat": "StoryMaps Potensi Wisata Alam Taman Nasional Lore Lindu",
+        "url_koordinat": "https://storymaps.arcgis.com/stories/908317f8816540109c2cbfc5931034ec",
+        "sumber_informasi": "Jadesta Kementerian Pariwisata",
+        "url_informasi": "https://jadesta.kemenpar.go.id/desa/mata_air_panas_bora",
+        "metode_koordinat": "Koordinat desimal yang dipublikasikan",
+        "catatan_lokasi": "Titik lokasi pemandian; alamat kecamatan mengikuti Jadesta yang lebih baru.",
+        "plus_code": null,
+        "status_verifikasi": "Terverifikasi dokumen; belum survei lapangan",
+        "status_operasional": "Belum diverifikasi",
+        "tanggal_verifikasi": "2026-12-18"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.938899,
+          -1.054525
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SGI-W002",
+      "properties": {
+        "id": "SGI-W002",
+        "nama": "Air Terjun Wera",
+        "name": "Air Terjun Wera",
+        "kategori": "Air terjun",
+        "desa": "Balumpewa",
+        "kecamatan": "Dolo Barat",
+        "kabupaten": "Sigi",
+        "provinsi": "Sulawesi Tengah",
+        "alamat": "Desa Balumpewa, Kecamatan Dolo Barat, Kabupaten Sigi, Sulawesi Tengah, Indonesia",
+        "deskripsi": "Air terjun di kawasan Taman Wisata Alam Wera dengan jalur berjalan kaki di lingkungan hutan.",
+        "latitude": -1.0445125,
+        "longitude": 119.8504219,
+        "sumber_koordinat": "Trip.com (Plus Code)",
+        "url_koordinat": "https://id.trip.com/travel-guide/attraction/sigi-regency/wera-waterfall-136776141/",
+        "sumber_informasi": "Dinas Pariwisata Provinsi Sulawesi Tengah; BPS Kabupaten Sigi",
+        "url_informasi": "https://pariwisata.sultengprov.go.id/data-pariwisata/destinasi-pariwisata/daya-tarik-wisata/dtw-kabupaten-sigi/81-air-terjun-wera.html",
+        "metode_koordinat": "Pusat sel Plus Code, prefiks dipulihkan menggunakan lokasi Balumpewa",
+        "catatan_lokasi": "Koordinat dari layanan komersial, bukan survei GPS; titik air terjun bukan area parkir. Kecamatan mengikuti BPS 2024.",
+        "plus_code": "6PCXXV42+55V",
+        "status_verifikasi": "Nama dan wilayah terverifikasi dokumen; titik hasil dekode Plus Code komersial",
+        "status_operasional": "Belum diverifikasi",
+        "tanggal_verifikasi": "2026-12-18",
+        "url_referensi_prefiks": "https://mapcarta.com/27116356",
+        "url_sumber_tambahan": "https://web-api.bps.go.id/download.php?f=HJxApMfP8yzuzTVpRTAqpGxJcUN0c0ZpQXdqYmZlbVFDRGZpeTZvQTB2N0VLWTVFS25TRnczQ1JMT3dRQmVDWDM3SmJxUFpLOXZVbnprYXlXbFFOQUtqWURTQXRjaW1SaGJiT2RqMVQwdnlucW8vSTVoZDJ1TVRIOWtnQlcwNFdaYmFURlczQVNFNUtCM0pTZURRaE55amhMaGRCQUNHTUEzMEV0aUxFVDNoaXcyZnFyM1RvOUw4R25UdlF4b3NxYmRTdUFOcTdxcE40UVRia1pMZXAwMG1aanpvTmNybFJodDFZeSszNDg2WG9YNmpRdGRuWk9hTGZrcVhXTzNvOE85NEFDRkxWc1pxT0pvV3U%3D#page=34"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.8504219,
+          -1.0445125
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SGI-W003",
+      "properties": {
+        "id": "SGI-W003",
+        "nama": "Bukit Paralayang Matantimali",
+        "name": "Bukit Paralayang Matantimali",
+        "kategori": "Bukit dan paralayang",
+        "desa": "Matantimali",
+        "kecamatan": "Marawola Barat",
+        "kabupaten": "Sigi",
+        "provinsi": "Sulawesi Tengah",
+        "alamat": "Desa Matantimali, Kecamatan Marawola Barat, Kabupaten Sigi, Sulawesi Tengah, Indonesia",
+        "deskripsi": "Kawasan wisata perbukitan yang dikenal untuk kegiatan paralayang dan panorama lembah.",
+        "latitude": -0.9495375,
+        "longitude": 119.8151094,
+        "sumber_koordinat": "Trip.com (Plus Code)",
+        "url_koordinat": "https://in.trip.com/travel-guide/attraction/marawola-barat/matantimali-paragliding-site-146872211/",
+        "sumber_informasi": "BPS Kabupaten Sigi, Statistik Daerah 2024",
+        "url_informasi": "https://web-api.bps.go.id/download.php?f=HJxApMfP8yzuzTVpRTAqpGxJcUN0c0ZpQXdqYmZlbVFDRGZpeTZvQTB2N0VLWTVFS25TRnczQ1JMT3dRQmVDWDM3SmJxUFpLOXZVbnprYXlXbFFOQUtqWURTQXRjaW1SaGJiT2RqMVQwdnlucW8vSTVoZDJ1TVRIOWtnQlcwNFdaYmFURlczQVNFNUtCM0pTZURRaE55amhMaGRCQUNHTUEzMEV0aUxFVDNoaXcyZnFyM1RvOUw4R25UdlF4b3NxYmRTdUFOcTdxcE40UVRia1pMZXAwMG1aanpvTmNybFJodDFZeSszNDg2WG9YNmpRdGRuWk9hTGZrcVhXTzNvOE85NEFDRkxWc1pxT0pvV3U%3D#page=34",
+        "metode_koordinat": "Pusat sel Plus Code, prefiks dipulihkan menggunakan lokasi Matantimali",
+        "catatan_lokasi": "Koordinat dari layanan komersial untuk lokasi paralayang; bukan titik pusat desa.",
+        "plus_code": "6PFX3R28+52Q",
+        "status_verifikasi": "Nama dan wilayah terverifikasi dokumen; titik hasil dekode Plus Code komersial",
+        "status_operasional": "Belum diverifikasi",
+        "tanggal_verifikasi": "2026-12-18",
+        "url_referensi_prefiks": "https://mapcarta.com/16281920"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.8151094,
+          -0.9495375
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SGI-W004",
+      "properties": {
+        "id": "SGI-W004",
+        "nama": "Danau Lindu",
+        "name": "Danau Lindu",
+        "kategori": "Danau",
+        "desa": null,
+        "kecamatan": "Lindu",
+        "kabupaten": "Sigi",
+        "provinsi": "Sulawesi Tengah",
+        "alamat": "Kecamatan Lindu, Kabupaten Sigi, Sulawesi Tengah, Indonesia",
+        "deskripsi": "Danau alami di kawasan dataran Lindu yang dikelilingi perbukitan dan permukiman tepi danau.",
+        "latitude": -1.3187,
+        "longitude": 120.0809,
+        "sumber_koordinat": "Mapcarta / GeoNames (ID 1637620)",
+        "url_koordinat": "https://mapcarta.com/15620918",
+        "sumber_informasi": "BPS Kabupaten Sigi, Statistik Daerah 2024",
+        "url_informasi": "https://web-api.bps.go.id/download.php?f=HJxApMfP8yzuzTVpRTAqpGxJcUN0c0ZpQXdqYmZlbVFDRGZpeTZvQTB2N0VLWTVFS25TRnczQ1JMT3dRQmVDWDM3SmJxUFpLOXZVbnprYXlXbFFOQUtqWURTQXRjaW1SaGJiT2RqMVQwdnlucW8vSTVoZDJ1TVRIOWtnQlcwNFdaYmFURlczQVNFNUtCM0pTZURRaE55amhMaGRCQUNHTUEzMEV0aUxFVDNoaXcyZnFyM1RvOUw4R25UdlF4b3NxYmRTdUFOcTdxcE40UVRia1pMZXAwMG1aanpvTmNybFJodDFZeSszNDg2WG9YNmpRdGRuWk9hTGZrcVhXTzNvOE85NEFDRkxWc1pxT0pvV3U%3D#page=34",
+        "metode_koordinat": "Koordinat representatif danau",
+        "catatan_lokasi": "Titik di badan air, bukan dermaga atau titik akhir navigasi darat.",
+        "plus_code": null,
+        "status_verifikasi": "Terverifikasi dokumen; belum survei lapangan",
+        "status_operasional": "Belum diverifikasi",
+        "tanggal_verifikasi": "2026-12-18"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.0809,
+          -1.3187
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SGI-W005",
+      "properties": {
+        "id": "SGI-W005",
+        "nama": "Air Terjun Panas Maima",
+        "name": "Air Terjun Panas Maima",
+        "kategori": "Air terjun panas",
+        "desa": "Lawua",
+        "kecamatan": "Kulawi Selatan",
+        "kabupaten": "Sigi",
+        "provinsi": "Sulawesi Tengah",
+        "alamat": "Desa Lawua, Kecamatan Kulawi Selatan, Kabupaten Sigi, Sulawesi Tengah, Indonesia",
+        "deskripsi": "Air terjun dengan aliran air hangat dari kawasan geotermal di Desa Lawua.",
+        "latitude": -1.60074,
+        "longitude": 120.06205,
+        "sumber_koordinat": "Jurnal PeWeKa Tadulako 2024, tabel geosite, hlm. 104",
+        "url_koordinat": "https://pewekatadulako.fatek.untad.ac.id/index.php/JPWKT/article/download/38/39#page=4",
+        "sumber_informasi": "Jadesta Kementerian Pariwisata",
+        "url_informasi": "https://jadesta.kemenpar.go.id/desa/air_terjun_panas_lawua",
+        "metode_koordinat": "Koordinat desimal dari publikasi",
+        "catatan_lokasi": "Titik situs geologi; akses akhir melalui jalur pejalan kaki.",
+        "plus_code": null,
+        "status_verifikasi": "Terverifikasi dokumen; belum survei lapangan",
+        "status_operasional": "Belum diverifikasi",
+        "tanggal_verifikasi": "2026-12-18"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.06205,
+          -1.60074
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SGI-W006",
+      "properties": {
+        "id": "SGI-W006",
+        "nama": "Rano Rompi",
+        "name": "Rano Rompi",
+        "kategori": "Danau",
+        "desa": "Sibowi",
+        "kecamatan": "Tanambulava",
+        "kabupaten": "Sigi",
+        "provinsi": "Sulawesi Tengah",
+        "alamat": "Desa Sibowi, Kecamatan Tanambulava, Kabupaten Sigi, Sulawesi Tengah, Indonesia",
+        "deskripsi": "Telaga kecil di kawasan Lore Lindu, dikenal untuk aktivitas alam seperti berkemah dan pengamatan lingkungan.",
+        "latitude": -1.116627,
+        "longitude": 119.967026,
+        "sumber_koordinat": "StoryMaps Potensi Wisata Alam Taman Nasional Lore Lindu",
+        "url_koordinat": "https://storymaps.arcgis.com/stories/908317f8816540109c2cbfc5931034ec",
+        "sumber_informasi": "StoryMaps Potensi Wisata Alam Taman Nasional Lore Lindu",
+        "url_informasi": "https://storymaps.arcgis.com/stories/908317f8816540109c2cbfc5931034ec",
+        "metode_koordinat": "Koordinat desimal yang dipublikasikan",
+        "catatan_lokasi": "Titik lokasi telaga; bukan titik akses kendaraan.",
+        "plus_code": null,
+        "status_verifikasi": "Terverifikasi dokumen; belum survei lapangan",
+        "status_operasional": "Belum diverifikasi",
+        "tanggal_verifikasi": "2026-12-18"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.967026,
+          -1.116627
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SGI-W007",
+      "properties": {
+        "id": "SGI-W007",
+        "nama": "Desa Wisata Anggrek Karunia",
+        "name": "Desa Wisata Anggrek Karunia",
+        "kategori": "Desa wisata",
+        "desa": "Karunia",
+        "kecamatan": "Palolo",
+        "kabupaten": "Sigi",
+        "provinsi": "Sulawesi Tengah",
+        "alamat": "Desa Karunia, Kecamatan Palolo, Kabupaten Sigi, Sulawesi Tengah, Indonesia",
+        "deskripsi": "Desa wisata berbasis masyarakat yang mengembangkan budidaya anggrek dan edukasi konservasi.",
+        "latitude": -1.199292,
+        "longitude": 120.060765,
+        "sumber_koordinat": "StoryMaps Potensi Wisata Alam Taman Nasional Lore Lindu",
+        "url_koordinat": "https://storymaps.arcgis.com/stories/908317f8816540109c2cbfc5931034ec",
+        "sumber_informasi": "Jadesta Kementerian Pariwisata",
+        "url_informasi": "https://jadesta.kemenpar.go.id/desa/anggrek_karunia",
+        "metode_koordinat": "Koordinat desimal yang dipublikasikan",
+        "catatan_lokasi": "Titik representatif desa wisata; bukan koordinat setiap kebun anggrek.",
+        "plus_code": null,
+        "status_verifikasi": "Terverifikasi dokumen; belum survei lapangan",
+        "status_operasional": "Belum diverifikasi",
+        "tanggal_verifikasi": "2026-12-18"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.060765,
+          -1.199292
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SGI-W008",
+      "properties": {
+        "id": "SGI-W008",
+        "nama": "Pemandian Air Panas Kadidia",
+        "name": "Pemandian Air Panas Kadidia",
+        "kategori": "Pemandian air panas",
+        "desa": "Kadidia",
+        "kecamatan": "Nokilalaki",
+        "kabupaten": "Sigi",
+        "provinsi": "Sulawesi Tengah",
+        "alamat": "Desa Kadidia, Kecamatan Nokilalaki, Kabupaten Sigi, Sulawesi Tengah, Indonesia",
+        "deskripsi": "Kolam air panas di kawasan Lore Lindu yang memanfaatkan sumber panas alami di sekitar lokasi.",
+        "latitude": -1.1895056,
+        "longitude": 120.1209028,
+        "sumber_koordinat": "StoryMaps Potensi Wisata Alam Taman Nasional Lore Lindu",
+        "url_koordinat": "https://storymaps.arcgis.com/stories/908317f8816540109c2cbfc5931034ec",
+        "sumber_informasi": "StoryMaps Potensi Wisata Alam Taman Nasional Lore Lindu",
+        "url_informasi": "https://storymaps.arcgis.com/stories/908317f8816540109c2cbfc5931034ec",
+        "metode_koordinat": "Konversi derajat, menit, detik ke desimal",
+        "catatan_lokasi": "Koordinat sumber: 1°11’22,22” LS; 120°7’15,25” BT.",
+        "plus_code": null,
+        "status_verifikasi": "Terverifikasi dokumen; belum survei lapangan",
+        "status_operasional": "Belum diverifikasi",
+        "tanggal_verifikasi": "2026-12-18"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.1209028,
+          -1.1895056
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "SGI-W009",
+      "properties": {
+        "id": "SGI-W009",
+        "nama": "Air Terjun Kamarora",
+        "name": "Air Terjun Kamarora",
+        "kategori": "Air terjun",
+        "desa": "Kamarora",
+        "kecamatan": "Nokilalaki",
+        "kabupaten": "Sigi",
+        "provinsi": "Sulawesi Tengah",
+        "alamat": "Desa Kamarora, Kecamatan Nokilalaki, Kabupaten Sigi, Sulawesi Tengah, Indonesia",
+        "deskripsi": "Air terjun di kawasan hutan Lore Lindu dengan jalur wisata berjalan kaki.",
+        "latitude": -1.208055,
+        "longitude": 120.141638,
+        "sumber_koordinat": "StoryMaps Potensi Wisata Alam Taman Nasional Lore Lindu",
+        "url_koordinat": "https://storymaps.arcgis.com/stories/908317f8816540109c2cbfc5931034ec",
+        "sumber_informasi": "StoryMaps Potensi Wisata Alam Taman Nasional Lore Lindu",
+        "url_informasi": "https://storymaps.arcgis.com/stories/908317f8816540109c2cbfc5931034ec",
+        "metode_koordinat": "Koordinat desimal yang dipublikasikan",
+        "catatan_lokasi": "Nama desa mengikuti katalog wisata; tidak menentukan Kamarora A atau B tanpa bukti.",
+        "plus_code": null,
+        "status_verifikasi": "Terverifikasi dokumen; belum survei lapangan",
+        "status_operasional": "Belum diverifikasi",
+        "tanggal_verifikasi": "2026-12-18"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.141638,
+          -1.208055
+        ]
+      }
+    }
+  ]
+}
